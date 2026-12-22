@@ -8,6 +8,8 @@ Germany plans a mandatory pension for self-employed people (start planned for 20
 > (report of 23 June 2026) and the coalition's plan. No draft bill (Referentenentwurf) is out. The check says so on
 > the page, with sources and the "as of" date.
 
+[![Altersvorsorgepflicht: Betrifft mich das?: screenshot](https://hmsk.life/assets/images/tools/altersvorsorgepflicht.png)](https://hmsk.life/tools/altersvorsorgepflicht/)
+
 ## What it does
 
 - Five questions: self-employed now or starting soon? already in a mandatory scheme (KSK, Versorgungswerk, Handwerk, other DRV duty, LAK)? main or side business? retirement age? existing private provision?
